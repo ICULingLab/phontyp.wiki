@@ -5,9 +5,11 @@
 
 * Meeting 2 (TBA)
 
-* Meeting 3
+* Meeting 3 (TBA)
 
 
 
-Created on March 6, 2021.
+**Version History**
+
+* Created on March 6, 2021.
 
