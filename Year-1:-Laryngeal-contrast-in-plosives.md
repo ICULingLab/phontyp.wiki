@@ -1,11 +1,15 @@
 **Year 1: Laryngeal contrast in plosives**
 **2021.4.1 - 2022.3.31** 
 
-* Meeting 1
 
-* Meeting 2 (TBA)
+* Meeting 1 (July 10 2021)
+* > Location: Online (Zoom)
+* > Time: TBA
+* > Program: TBA
 
-* Meeting 3 (TBA)
+* Meeting 2 (October 2021)
+
+* Meeting 3 (January 2022)
 
 
 
