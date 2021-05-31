@@ -5,7 +5,8 @@
 * Meeting 1 (July 10 2021)
 * > Location: Online (Zoom)
 * > Time: TBA
-* > Program: TBA
+* > Program: 
+* > > Hiroto Uchihara
 
 * Meeting 2 (October 2021)
 
