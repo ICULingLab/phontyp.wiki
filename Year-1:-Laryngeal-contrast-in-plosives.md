@@ -9,8 +9,14 @@
 * > Location: Online (Zoom)
 
 * > Time (tentative): 9:30 - 11:30 am AND 3 - 6 pm (Sat) July 20 [JST]
-* > > > 9:30-11:30 (Sat) July 10 (JST) is 8:30-10:30 pm (Fri) July 9(USA, Canada), 7:30-9:30 pm (Fri) July 9 (Mexico)
-* > > > 3-6 pm (Sat) July 10 (JST) is 8-11 am (Sat) (France), 11:30-2:30 pm (India) 
+
+* > > > **9:30-11:30 (Sat) July 10 (JST)** is 
+* > > > > 8:30-10:30 pm (Fri) July 9(USA, Canada)
+* > > > > 7:30-9:30 pm (Fri) July 9 (Mexico)
+
+* > > > **3-6 pm (Sat) July 10 (JST)** is 
+* > > > > 8-11 am (Sat) July 10  (France)
+* > > > > 11:30-2:30 pm (Sat) July 10 (India) 
 
 * > Program: 
 * > > Andries Coetzee
