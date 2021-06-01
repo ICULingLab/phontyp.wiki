@@ -19,10 +19,10 @@
   * Program: 
     >  Andries Coetzee  
     >  Hiroto Uchihara  
-    >  Cédric Patin
-    >  Jeremy Perkins
-    >  Seunghun J. Lee
-    >  Yuko Abe
+    >  Cédric Patin  
+    >  Jeremy Perkins  
+    >  Seunghun J. Lee  
+    >  Yuko Abe  
 
 
 ### 2. Meeting 2 (October 2021)
