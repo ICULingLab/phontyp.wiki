@@ -17,9 +17,9 @@
       > >  11:30-2:30 pm (Sat) July 10 (India) 
 
   * Program: 
-    >  Andries Coetzee
+    >  Andries Coetzee  
     >  Cédric Patin   
-    >  Daisuke Shinagawa
+    >  Daisuke Shinagawa  
     >  Hiroto Uchihara  
     >  Jeremy Perkins  
     >  Julian Villegas  
