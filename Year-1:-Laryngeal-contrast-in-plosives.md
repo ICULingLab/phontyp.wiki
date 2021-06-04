@@ -21,6 +21,7 @@
     >  Cédric Patin   
     >  Daisuke Shinagawa  
     >  Hiroto Uchihara  
+    >  Kyosuke Yamamoto  
     >  Jeremy Perkins  
     >  Julian Villegas  
     >  Naoki Ueta  
