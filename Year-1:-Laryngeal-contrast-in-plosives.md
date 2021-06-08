@@ -27,6 +27,7 @@
     >  Naoki Ueta  
     >  Priyankoo Sarmah  
     >  Seunghun J. Lee  
+    >  Shuichiro Nakao "Laryngeal contrast in Classical Arabic"   
     >  Yuko Abe  
 
 
